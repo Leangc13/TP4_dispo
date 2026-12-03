@@ -1,0 +1,23 @@
+Circuit: * C:\Users\lean1\OneDrive\Documentos\Electronica\Dipositivos semiconductores\TP4\TP4\fase_2\mosfet_base.asc
+
+Warning:  Acde = 2.02052 is too large.
+.step vds=0.05
+.step vds=1
+
+Date: Thu Dec 03 20:02:41 2026
+Total elapsed time: 0.123 seconds.
+
+tnom = 27
+temp = 27
+method = trap
+totiter = 1004
+traniter = 0
+tranpoints = 0
+accept = 0
+rejected = 0
+matrix size = 4
+fillins = 0
+solver = Normal
+Matrix Compiler1:       7 opcodes  0.0/[0.0]/0.1
+Matrix Compiler2: 216 bytes object code size  0.0/0.1/[0.0]
+
